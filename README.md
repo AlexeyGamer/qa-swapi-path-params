@@ -48,6 +48,20 @@
 - Значения вида "n/a" в числовых полях — важный кейс: валидация схемы не должна падать.
 - Одного запроса с переменной достаточно, чтобы покрыть любое количество ресурсов.
 
+## Скриншоты
+
+https://github.com/AlexeyGamer/qa-swapi-path-params/blob/25fb3a24cf74791aa353624f1aad3dd163571b6f/path-variables-darthvader-console.png.png
+
+https://github.com/AlexeyGamer/qa-swapi-path-params/blob/25fb3a24cf74791aa353624f1aad3dd163571b6f/path-variables-darthvader.png.png
+
+https://github.com/AlexeyGamer/qa-swapi-path-params/blob/25fb3a24cf74791aa353624f1aad3dd163571b6f/path-variables-luke.png.png
+
+https://github.com/AlexeyGamer/qa-swapi-path-params/blob/25fb3a24cf74791aa353624f1aad3dd163571b6f/path-variables-r2d2.png.png
+
+https://github.com/AlexeyGamer/qa-swapi-path-params/blob/25fb3a24cf74791aa353624f1aad3dd163571b6f/people-search-luke-skywalker.png.png
+
+https://github.com/AlexeyGamer/qa-swapi-path-params/blob/25fb3a24cf74791aa353624f1aad3dd163571b6f/swapi-docs-path-param.png.png
+
 ## Лицензия
 
 MIT
